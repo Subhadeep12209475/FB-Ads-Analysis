@@ -1,0 +1,95 @@
+# Final Marketing Report
+
+## Underperforming Campaign Insights
+
+- ** OMEN COTTON CLASSICS**: ROAS=0.3223102828349328, CTR=0.0075774660592666096, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **M-n Bold Colors Drop**: ROAS=0.7065712286744525, CTR=0.007626175852966539, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN  Si-nature  Soft**: ROAS=0.9756932032885667, CTR=0.01867662080532681, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN  Signture  Soft**: ROAS=0.3251098570185809, CTR=0.005513856408676535, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN -ignature Soft**: ROAS=0.8685082597341736, CTR=0.013639161771437334, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN BLD COLORS DROP**: ROAS=0.401488035391112, CTR=0.010108711692655812, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN BOL COLORS DROP**: ROAS=0.5543044139246052, CTR=0.004522264397371536, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN BOLD  OLORS DROP**: ROAS=0.40713089781242284, CTR=0.006118959374048809, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN BOLD COL RS DROP**: ROAS=0.2771732504267252, CTR=0.005382933217984764, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN COMFORTMA LAUNCH**: ROAS=0.22057604773622677, CTR=0.009541503245487281, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN PREMIUM MOD-L**: ROAS=0.33835339863904884, CTR=0.005705687810982332, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN SIGATURE SOFT**: ROAS=0.3626469472885855, CTR=0.016319727100050394, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN Signa-ure Soft**: ROAS=0.8957200826889213, CTR=0.021514667127489524, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN Signatu e Soft**: ROAS=0.4854525139664805, CTR=0.013162002095315473, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN Signatue Soft**: ROAS=0.9335083998249335, CTR=0.01659236133727133, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN Signature Sot**: ROAS=0.9537101707569663, CTR=0.012317804499213101, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN-SIGNATURE SOFT**: ROAS=0.5861470922985204, CTR=0.011023622047244094, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **MEN_Signature_S ft**: ROAS=0.33040873100791784, CTR=0.01186584332243613, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Me-_Bold_Colors_Drop**: ROAS=0.4230124743995532, CTR=0.011593044173495902, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men  Bold  Coors  Drop**: ROAS=0.16723302322990363, CTR=0.007167298622029039, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men B-ld Colors Drop**: ROAS=0.9135719298245614, CTR=0.006624495328601204, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men Bold C-lors Drop**: ROAS=0.6239101057035487, CTR=0.01304051737045212, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men Bold Color- Drop**: ROAS=0.3220789850624105, CTR=0.011356000537562156, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men Bold Colors  rop**: ROAS=0.7411556177201147, CTR=0.01177797684217511, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men Bold Colors Dr p**: ROAS=0.23506908217142491, CTR=0.008890469416785207, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men BoldColors Drop**: ROAS=0.50751676817516, CTR=0.006098016993907736, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men Prem um Modal**: ROAS=0.333033303330333, CTR=0.0077402709094818315, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Men-Bold Colors Drop**: ROAS=0.8733139105923304, CTR=0.013990645092323657, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **WOM N FIT & LIFT**: ROAS=0.7235067324481735, CTR=0.022847166588569615, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **WOMEN Cotton Classis**: ROAS=0.908574882400862, CTR=0.012559148966449638, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **WOMEN SUMMER INVSIBLE**: ROAS=0.4359409321241382, CTR=0.01067328575860999, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Wom-n Fit & Lift**: ROAS=0.5248963730569949, CTR=nan, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Women C-tton Classics**: ROAS=0.8345030131970401, CTR=0.007958926594648242, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Women Fit & ift**: ROAS=0.2809194814056636, CTR=0.012274888344618932, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Women Summ-r Invisible**: ROAS=0.5529200717560294, CTR=0.011334103378573492, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **Women_-it_&_Lift**: ROAS=0.663361053052875, CTR=0.01374237025014995, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **en comfortmax launch**: ROAS=0.7809782409276044, CTR=0.016092825282061747, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **men sig ature soft**: ROAS=0.24404488483496292, CTR=0.012957519482065511, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **w men cotton classics**: ROAS=0.8703569168756299, CTR=0.008770128162997043, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **women Summer In isible**: ROAS=0.3324985791418017, CTR=0.012924382716049383, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **women Summer Invi-ible**: ROAS=0.6638065211318195, CTR=0.012030041374347905, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **women_Summer_Inisible**: ROAS=0.5342683754880326, CTR=0.00954749186467735, Low ROAS likely due to creative fatigue or targeting mismatch.
+- **women_Summer_Invisi-le**: ROAS=0.763236485704364, CTR=0.00862537689684148, Low ROAS likely due to creative fatigue or targeting mismatch.
+
+## Creative Recommendations
+
+- ** OMEN COTTON CLASSICS**: Experience Comfort Like Never Before | CTA: Shop Now
+- **M-n Bold Colors Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN  Si-nature  Soft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN  Signture  Soft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN -ignature Soft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN BLD COLORS DROP**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN BOL COLORS DROP**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN BOLD  OLORS DROP**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN BOLD COL RS DROP**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN COMFORTMA LAUNCH**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN PREMIUM MOD-L**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN SIGATURE SOFT**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN Signa-ure Soft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN Signatu e Soft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN Signatue Soft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN Signature Sot**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN-SIGNATURE SOFT**: Experience Comfort Like Never Before | CTA: Shop Now
+- **MEN_Signature_S ft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Me-_Bold_Colors_Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men  Bold  Coors  Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men B-ld Colors Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men Bold C-lors Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men Bold Color- Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men Bold Colors  rop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men Bold Colors Dr p**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men BoldColors Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men Prem um Modal**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Men-Bold Colors Drop**: Experience Comfort Like Never Before | CTA: Shop Now
+- **WOM N FIT & LIFT**: Experience Comfort Like Never Before | CTA: Shop Now
+- **WOMEN Cotton Classis**: Experience Comfort Like Never Before | CTA: Shop Now
+- **WOMEN SUMMER INVSIBLE**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Wom-n Fit & Lift**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Women C-tton Classics**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Women Fit & ift**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Women Summ-r Invisible**: Experience Comfort Like Never Before | CTA: Shop Now
+- **Women_-it_&_Lift**: Experience Comfort Like Never Before | CTA: Shop Now
+- **en comfortmax launch**: Experience Comfort Like Never Before | CTA: Shop Now
+- **men sig ature soft**: Experience Comfort Like Never Before | CTA: Shop Now
+- **w men cotton classics**: Experience Comfort Like Never Before | CTA: Shop Now
+- **women Summer In isible**: Experience Comfort Like Never Before | CTA: Shop Now
+- **women Summer Invi-ible**: Experience Comfort Like Never Before | CTA: Shop Now
+- **women_Summer_Inisible**: Experience Comfort Like Never Before | CTA: Shop Now
+- **women_Summer_Invisi-le**: Experience Comfort Like Never Before | CTA: Shop Now
+
+Generated: 2025-11-30 03:26:50.329079

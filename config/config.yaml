@@ -1,0 +1,8 @@
+seed: 42
+use_sample_data: true
+
+thresholds:
+  low_ctr: 0.012
+  roas_underperform: 1.0
+
+
